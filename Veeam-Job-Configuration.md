@@ -14,6 +14,6 @@ Repeat this for any existing jobs that should be connected to Momentum.
 
 ## Moving On
 
-The next step is to configure a service with Momentum. Check out the Services Page for a list of services and instructions.
+The next step is to configure a service with Momentum. Check out the [Services page](https://github.com/MelonSmasher/Momentum/wiki/Services) for a list of services and instructions.
 
  
