@@ -20,7 +20,7 @@ Within the "Environment Variables" window find the "Path" variable under the "Sy
 
 While in the edit window click "New" to add a new entry. Add the following line: `C:\Program Files\Momentum\`
 
-![](https://raw.githubusercontent.com/MelonSmasher/Momentum/master/assets/img/screens/screen9.PNG)
+![](https://raw.githubusercontent.com/MelonSmasher/Momentum/master/assets/img/screens/screen10.PNG)
 
 To finish up, click "Ok" on every window that you opened in each previous step.
 
