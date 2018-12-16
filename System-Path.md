@@ -1,5 +1,3 @@
-## System Path
-
 To add Momentum to your system path do the following on your Veeam server.
 
 From explorer right click on "This PC" or "Computer" and select `properties` from the context menu.
