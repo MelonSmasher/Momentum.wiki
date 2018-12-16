@@ -1,3 +1,5 @@
+## Installation
+
 Download the latest release archive from the [releases page](https://github.com/MelonSmasher/Momentum/releases).
 
 After extracting the archive run `setup.exe` located in the folder. Then follow the prompts within the installation Wizard.
@@ -20,3 +22,8 @@ Click close.
 
 That's it 🤘! If you chose the default options, Momentum is installed to `C:\Program Files\Momentum\`.
 
+---
+
+### System Path
+
+The next step is to add Momentum to your system path. Click here to continue.
