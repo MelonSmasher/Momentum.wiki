@@ -26,4 +26,4 @@ That's it 🤘! If you chose the default options, Momentum is installed to `C:\P
 
 ### System Path
 
-The next step is to add Momentum to your system path. Click here to continue.
+The next step is to add Momentum to your system path. [Click here to continue](https://github.com/MelonSmasher/Momentum/wiki/System-Path).
