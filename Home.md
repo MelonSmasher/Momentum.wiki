@@ -10,5 +10,5 @@ After you have Momentum wired up, configure a service or two.
 
 ## Services
 
-Check out the Services page for a list of services and their configurations.
+Check out the [Services page](https://github.com/MelonSmasher/Momentum/wiki/Services) for a list of services and their configurations.
 
