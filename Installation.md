@@ -18,5 +18,5 @@ Click next.
 
 Click close.
 
-That's it. If you chose the default options, Momentum is installed to `C:\Program Files\Momentum\`.
+That's it 🤘! If you chose the default options, Momentum is installed to `C:\Program Files\Momentum\`.
 
