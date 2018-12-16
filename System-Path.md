@@ -32,4 +32,4 @@ Now that Momentum is in your System Path, you can run the binary from the comman
 
 ## Moving On
 
-The next step is to connect Momentum to a Veeam Backup or Backup Copy job. Click here to connect Momentum to Veeam.
+The next step is to connect Momentum to a Veeam Backup or Backup Copy job. Click here to [connect Momentum to Veeam](https://github.com/MelonSmasher/Momentum/wiki/Veeam-Job-Configuration).
