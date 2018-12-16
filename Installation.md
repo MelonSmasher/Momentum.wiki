@@ -1,5 +1,3 @@
-## Installation
-
 Download the latest release archive from the [releases page](https://github.com/MelonSmasher/Momentum/releases) to your Veeam server.
 
 After extracting the archive run `setup.exe` located in the folder on your Veeam server. Then follow the prompts within the installation Wizard.
