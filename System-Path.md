@@ -24,6 +24,10 @@ While in the edit window click "New" to add a new entry. Add the following line:
 
 To finish up, click "Ok" on every window that you opened in each previous step.
 
+Test that Momentum is in your System Path by opening a command prompt, and running the `momentum` command.
+
+![](https://raw.githubusercontent.com/MelonSmasher/Momentum/master/assets/img/screens/screen11.PNG)
+
 Now that Momentum is in your System Path, you can run the binary from the command-line without being in `C:\Program Files\Momentum\`.
 
 ---
