@@ -10,7 +10,5 @@ After you have Momentum wired up, configure a service or two.
 
 ## Services
 
-* Slack
-
-... More services coming soon!
+Check out the Services page for a list of services and their configurations.
 
