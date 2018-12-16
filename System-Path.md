@@ -34,4 +34,4 @@ Now that Momentum is in your System Path, you can run the binary from the comman
 
 ## Moving On
 
-The next step is to connect Momentum to a service like Slack. Click here to add a Slack web hook.
+The next step is to connect Momentum to a Veeam Backup or Backup Copy job. Click here to connect Momentum to Veeam.
